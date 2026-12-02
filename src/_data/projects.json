@@ -5,7 +5,7 @@
     "data": [
       {
         "title": "aitrack.work",
-        "status": 1,
+        "status": 2,
         "description": "A simple task-based time tracker.",
         "web": "https://aitrack.work",
         "source": "https://codeberg.org/ttntm/itrack"
@@ -29,7 +29,7 @@
       },
       {
         "title": "bundestrojaner.at",
-        "status": 1,
+        "status": 2,
         "description": "A website for a campaign against mass surveillance.",
         "web": "https://bundestrojaner.at",
         "source": "https://github.com/AKVorrat/bundestrojaner.at"
