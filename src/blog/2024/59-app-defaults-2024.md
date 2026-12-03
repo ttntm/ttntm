@@ -9,6 +9,7 @@ tags:
   - series
 image: /img/blog/defaults-2024.jpg
 showToc: false
+hideProgress: true
 toot: https://fosstodon.org/@ttntm/113509235456238803
 ---
 

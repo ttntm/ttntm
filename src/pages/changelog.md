@@ -15,6 +15,12 @@ This also includes the [Activity Timeline](#timeline), a visual representation o
 
 <!-- DO NOT FORGET TO UPDATE THE SITE DATA FILE -->
 
+## 4.6
+
+<small>Released: 2026-12-03</small>
+
+- Added [/gear](/gear/)
+
 ## 4.5.3
 
 - Updated [/about](/about/)

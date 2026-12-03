@@ -23,11 +23,7 @@ I don't use any music streaming services. It's either local files via {% ext "cm
 
 ### Making Music
 
-I started playing guitar a long time ago, and I still do. [I owned many guitars](/blog/six-string-memories/), and currently, I'm using a [PRS SE Hollowbody Standard](/img/blog/guitars/prs.jpg) and a [Squier Strat](/img/blog/guitars/strat.jpg).
-
-The guitars are plugged into a Yamaha THR10v2 (the original THR10, with the v2 firmware - a _great_ modeling amp!) that's usually wired to a pair of ATH-M50x headphones. Occasionally, I'm using some vintage AKG K240s that I inherited from my father. My setup also includes a DigiTech JamMan Solo looper pedal - a recent addition, but quite a game changer for practicing alone (don't ask why I didn't get one 20 years ago, IDK).
-
-I also own a couple of effect pedals - an old HM-2, a random Chinese overdrive pedal, and a Tube Screamer I built from a kit - but I'm hardly using them these days.
+I started playing guitar a long time ago, and I still do. This is the gear I use: [/gear](/gear/)
 
 ## Software
 
@@ -59,4 +55,4 @@ I started with spreadsheets, but I've since moved to {% ext "Liftosaur", "https:
 <div class="hr shadow mb1"></div>
 
 **Updated**
-`Aug. 25th 2026`
+`Dec. 3rd 2026`

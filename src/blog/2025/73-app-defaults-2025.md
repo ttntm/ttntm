@@ -8,6 +8,7 @@ tags:
   - personal
   - series
 showToc: false
+hideProgress: true
 ---
 
 It's that time of the year again: here's my extended "frozen [/uses](/uses) page" for late 2025.

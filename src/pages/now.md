@@ -5,7 +5,6 @@ image: /img/now.jpg
 layout: page.njk
 permalink: /now/index.html
 ---
-
 <img src="/static/img/now.jpg" class="img-center img-fluid w100 mb2" alt="A photo of a graffiti on a wall saying 'What now?'">
 
 **Books**: guitar lessons/courses mostly, and anything other books I started and didn't finish yet
