@@ -12,12 +12,14 @@ A page dedicated to the gear I use to play [#guitar](/tags/guitar/).
 
 - [PRS SE Hollowbody Standard](/img/blog/guitars/prs.jpg)
   Upgraded with Gotoh locking tuners
-- [Squier Strat](/img/blog/guitars/strat2.jpg)
+- [Squier Bullet Strat](/img/blog/guitars/strat2.jpg) 
   Upgraded
-  - Pickups (Pre-Wired ST Pickguard Tex-Mex)
+  - Pickguard/Pickups (Fender Tex-Mex)
   - Saddles (Gotoh S11)
 
-Guitars that I don't own anymore: [Six String Memories](/blog/six-string-memories/)
+Guitars that I don't own anymore: 
+
+[Six String Memories](/blog/six-string-memories/)
 
 ## Amps
 
