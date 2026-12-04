@@ -12,13 +12,12 @@ A page dedicated to the gear I use to play [#guitar](/tags/guitar/).
 
 - [PRS SE Hollowbody Standard](/img/blog/guitars/prs.jpg)
   Upgraded with Gotoh locking tuners
-- [Squier Bullet Strat](/img/blog/guitars/strat2.jpg) 
+- [Squier Bullet Strat](/img/blog/guitars/strat2.jpg)
   Upgraded
   - Pickguard/Pickups (Fender Tex-Mex)
   - Saddles (Gotoh S11)
 
-Guitars that I don't own anymore: 
-
+Guitars that I don't own anymore:
 [Six String Memories](/blog/six-string-memories/)
 
 ## Amps
@@ -55,22 +54,26 @@ Guitars that I don't own anymore:
 ### Wishlist
 
 - Boss BD-2 Blues Driver
-- Digitech DOD Carcosa Fuzz
+  - or DigiTech Screamin' Blues
+  - or Keeley Super Phat Mod Full Range OD
+  - or TC Electronic Cinders Overdrive
+- DigiTech DOD Carcosa Fuzz
+  - or Behringer SF300 Super Fuzz
+    (if they ever make one with a metal case)
+  - or Sonicake Fazy Sandwich
 - MXR M234 Analog Chorus
+  - or TC Electronic Afterglow
 - TC Electronic SCF Gold Chorus/Flanger
 
 Mostly **just curious** about:
 
 - Behringer BM-13 Phaser
 - Behringer BM-15M Resonance Filter
-- Behringer SF300 Super Fuzz
-  (if they ever make one with a metal case)
 - Behringer Zentara Overdrive
 - EarthQuaker Devices Plumes Small Signal Shredder
 - JHS PackRat Distortion
 - MXR M169 Carbon Copy Analog Delay
 - MXR M68 Uni-Vibe Chorus/Vibrato
-- TC Electronic Cinders Overdrive
 - Warm Audio Throne Of Tone Dist/Boost/OD
 
 ## Other
@@ -85,4 +88,4 @@ Mostly **just curious** about:
 <div class="hr shadow mb1"></div>
 
 **Updated**
-`Dec. 3rd 2026`
+`Dec. 4th 2026`
