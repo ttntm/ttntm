@@ -32,37 +32,40 @@ Guitars that I don't own anymore:
 **On the board**:
 
 1. **Donner Ultimate Comp**
-2. **DIY Tube Screamer**
-  Built from a kit 20 years ago
-3. **Biyang Baby Boom DS-10**
-  An "amp in box" for 2 Marshall Plexi sounds, and 1 modded JCM 800 sound
-4. **TC Electronic Zeus**
-  A Klone clone
-5. **TC Electronic June-60**
+  Compressor
+2. **TC Electronic Zeus**
+  Overdrive/boost; a Klon clone
+3. **Boss BD-2 Blues Driver**
+  Overdrive
+4. **DemonFX Golden Rat**
+  Distortion; 3 RATs in one pedal, with operating modes for Vintage/Boost/Turbo RAT sounds
+5. **TC Electronic Afterglow**
+  Analog chorus
 6. **Sonicake BBD Wonder**
-  An analog delay with modulation, aka budget Deluxe Memory Man
+  Analog delay with modulation, aka budget Deluxe Memory Man
 7. **DigiTech JamMan Solo**
+  Looper
 
 **Others**:
 
+- **Biyang Baby Boom DS-10**
+  An "amp in box" for 3 Marshall sounds (2x Plexi, 1 modded JCM 800)
 - **Boss HM-2**
-- **DemonFX Golden Rat**
-  3 RATs in one pedal, with 3 switchable operating modes for the Vintage/Boost/Turbo RAT sounds
+- **TC Electronic June-60**
+- **Tube Screamer**
+  Built from a DIY kit 20 years ago
 - **Two Notes Le Crunch**
   A Dual Channel Tube Preamp; up for sale
 
 ### Wishlist
 
-- Boss BD-2 Blues Driver
-  - or DigiTech Screamin' Blues
-  - or Keeley Super Phat Mod Full Range OD
-  - or TC Electronic Cinders Overdrive
 - DigiTech DOD Carcosa Fuzz
   - or Behringer SF300 Super Fuzz
-    (if they ever make one with a metal case)
+    (if they ever make it with a metal case)
   - or Sonicake Fazy Sandwich
-- MXR M234 Analog Chorus
-  - or TC Electronic Afterglow
+  - or TC Electronic Honey Pot Fuzz
+- Keeley Super Phat Mod Full Range OD
+- MXR M290 Phase 95
 - TC Electronic SCF Gold Chorus/Flanger
 
 Mostly **just curious** about:
@@ -72,6 +75,9 @@ Mostly **just curious** about:
 - Behringer Zentara Overdrive
 - EarthQuaker Devices Plumes Small Signal Shredder
 - JHS PackRat Distortion
+- Mad Professor Sweet Honey OD
+  - or Joyo JF-36 Sweet Baby OD
+- MXR M234 Analog Chorus
 - MXR M169 Carbon Copy Analog Delay
 - MXR M68 Uni-Vibe Chorus/Vibrato
 - Warm Audio Throne Of Tone Dist/Boost/OD
@@ -88,4 +94,4 @@ Mostly **just curious** about:
 <div class="hr shadow mb1"></div>
 
 **Updated**
-`Dec. 4th 2026`
+`Dec. 9th 2026`
