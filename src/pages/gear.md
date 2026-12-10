@@ -66,6 +66,7 @@ Guitars that I don't own anymore:
   - or TC Electronic Honey Pot Fuzz
 - Keeley Super Phat Mod Full Range OD
 - MXR M290 Phase 95
+- T-Rex Mudhoney II
 - TC Electronic SCF Gold Chorus/Flanger
 
 Mostly **just curious** about:
@@ -74,6 +75,7 @@ Mostly **just curious** about:
 - Behringer BM-15M Resonance Filter
 - Behringer Zentara Overdrive
 - EarthQuaker Devices Plumes Small Signal Shredder
+- Empress Effects Heavy Menace
 - JHS PackRat Distortion
 - Mad Professor Sweet Honey OD
   - or Joyo JF-36 Sweet Baby OD
