@@ -40,12 +40,6 @@
         "feed": "https://chrisburnell.com/feed.xml"
       },
       {
-        "title": "geff.re",
-        "description": "Geffrey's personal site",
-        "url": "https://geff.re",
-        "feed": "https://geff.re/feed.xml"
-      },
-      {
         "title": "kayserifserif.place",
         "description": "Katherine Yang",
         "url": "https://kayserifserif.place",
@@ -64,10 +58,10 @@
         "feed": "https://www.markpitblado.me/feed.xml"
       },
       {
-        "title": "melkat.blog",
-        "description": "Melanie Kat",
-        "url": "https://melkat.blog",
-        "feed": "https://melkat.blog/rss.xml"
+        "title": "Schafe sind bessere Rasenmäher",
+        "description": "Robert's blog",
+        "url": "https://www.schafe-sind-bessere-rasenmaeher.de",
+        "feed": "https://www.schafe-sind-bessere-rasenmaeher.de/index.xml"
       },
       {
         "title": "rootCompute",

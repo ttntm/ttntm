@@ -76,6 +76,7 @@ Mostly **just curious** about:
 - Behringer Zentara Overdrive
 - EarthQuaker Devices Plumes Small Signal Shredder
 - Empress Effects Heavy Menace
+- Jam Pedals Rattler
 - JHS PackRat Distortion
 - Mad Professor Sweet Honey OD
   - or Joyo JF-36 Sweet Baby OD
@@ -96,4 +97,4 @@ Mostly **just curious** about:
 <div class="hr shadow mb1"></div>
 
 **Updated**
-`Dec. 9th 2026`
+`Dec. 10th 2026`
