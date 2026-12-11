@@ -67,7 +67,9 @@ Guitars that I don't own anymore:
 - Keeley Super Phat Mod Full Range OD
 - MXR M290 Phase 95
 - T-Rex Mudhoney II
+- TC Electronic MojoMojo
 - TC Electronic SCF Gold Chorus/Flanger
+- Wampler Pantheon Overdrive
 
 Mostly **just curious** about:
 
@@ -97,4 +99,4 @@ Mostly **just curious** about:
 <div class="hr shadow mb1"></div>
 
 **Updated**
-`Dec. 10th 2026`
+`Dec. 11th 2026`
