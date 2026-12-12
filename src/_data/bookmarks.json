@@ -368,30 +368,14 @@
         "url": "https://jackmcdade.com"
       },
       {
-        "title": "Lupin & Holmes",
-        "description": "A cybersecurity agency with an outstanding website.",
-        "url": "https://www.landh.tech"
-      },
-      {
         "title": "Lutra Security",
-        "description": "Another security agency with a really good looking website. Also: clean code, lit-html where it makes sense, and a home page that has <2MB which loads in <700ms.",
+        "description": "A security agency with a really good looking website. Also: clean code, lit-html where it makes sense, and a home page that has <2MB which loads in <700ms.",
         "url": "https://lutrasecurity.com"
       },
       {
         "title": "meyerweb",
         "description": "Eric A. Meyer's \"internet tradition\".",
         "url": "https://meyerweb.com"
-      },
-      {
-        "title": "pixelhop.io",
-        "description": "Unique design, a cute bunny and buttery smooth animations.",
-        "url": "https://www.pixelhop.io"
-      },
-      {
-        "title": "robinrendle.com",
-        "description": "Just overall greatness.",
-        "url": "https://robinrendle.com",
-        "feed": "https://robinrendle.com/feed.xml"
       },
       {
         "title": "Simon Collison",
