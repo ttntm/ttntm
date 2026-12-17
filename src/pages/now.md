@@ -7,21 +7,21 @@ permalink: /now/index.html
 ---
 <img src="/static/img/now.jpg" class="img-center img-fluid w100 mb2" alt="A photo of a graffiti on a wall saying 'What now?'">
 
-**Books**: guitar lessons/courses mostly, and anything other books I started and didn't finish yet
+**Books**: guitar lessons/courses mostly, and many other books I started and didn't finish yet
 
-**Games**: not playing a lot, when I do, it's Diablo II
+**Games**: hardly even turning on the PS5 at the moment
 
-**Guitar**: bought a tube amp, and some great pedal - in tone heaven right now
+**Guitar**: playing daily, suffering slight GAS, and enjoying having this hobby back
 
-**Life**: garden season's over, christmas season is approaching - looking forward to doing that for the 1st time in the new apartment
+**Life**: it's almost christmas, and we're enjoying that for the 1st time in our new apartment
 
-**Weight Lifting**: 531 is good to me, workouts are on autopilot basically
+**Weight Lifting**: 531 is good to me, workouts are on autopilot basically, progress is slow, but steady
 
-**Work**: building an ETL service, progress is good so far
+**Work**: finished the ETL service, happy I got to do that; curious what'll come next, but holidays first
 
 <div class="hr shadow mb1"></div>
 
 **Updated**
-`Nov. 4th 2026`
+`Dec. 17th 2026`
 
 An archive of past updates of this page can be found at [/then](/then/).
